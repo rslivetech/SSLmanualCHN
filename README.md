@@ -1,4 +1,4 @@
-[![Solid State Logic Live Help 中文操作手册](https://socialify.git.ci/imrsp/SSLmanualCHN/image?custom_language=JavaScript&description=1&font=Inter&forks=1&issues=1&language=1&name=1&owner=1&pattern=Plus&pulls=1&theme=Auto)](https://github.com/imrsp/SSLmanualCHN)
+[![Solid State Logic Live Help 中文操作手册](https://socialify.git.ci/rslivetech/SSLmanualCHN/image?custom_language=JavaScript&description=1&font=Inter&forks=1&issues=1&language=1&name=1&owner=1&pattern=Plus&pulls=1&theme=Auto)](https://github.com/rslivetech/SSLmanualCHN)
 
 # Solid State Logic Live Help 中文操作手册
 
